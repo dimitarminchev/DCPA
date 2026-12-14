@@ -1,17 +1,23 @@
-# Developing Cross-Platform Apps / Разработка на мултиплатформени приложения
+# Разработка на мултиплатформени приложения
 
-This repository contains the book **Developing Cross-Platform Apps** in two languages.
-Настоящото хранилище съдържа книгата **Разработка на мултиплатформени приложения** на два езика.
+Настоящото хранилище съдържа книгата **[Разработка на мултиплатформени приложения](https://dimitar-minchev.gitbook.io/developing-cross-platform-apps/)**. Всички материали се разпространяват под лиценз [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-| Language / Език | Folder / Папка | Read online / Четене онлайн |
-| :--- | :--- | :--- |
-| Български | [bg/](bg/README.md) | [GitBook](https://dimitar-minchev.gitbook.io/developing-cross-platform-apps/) |
-| English | [en/](en/README.md) | [GitBook](https://dimitar-minchev.gitbook.io/developing-cross-platform-apps/) |
+<img src="download/bg_cover.png" align="right" width="100" />
 
-The GitBook site is configured in [gitbook-docs.yaml](gitbook-docs.yaml) with one space per language and a language switcher.
-Сайтът в GitBook е конфигуриран в [gitbook-docs.yaml](gitbook-docs.yaml) с отделно пространство за всеки език и превключвател на езика.
+| Формат | ISBN | 
+| :--- | :--- |
+| [PDF](download/bg_book.pdf) | 978-619-7126-66-2 | 
+| [MOBI](download/bg_book.mobi) | 978-619-7126-67-9 |
+| [EPUB](download/bg_book.epub) | 978-619-7126-68-6 | 
 
-## License / Лиценз
 
-All materials are distributed under the [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
-Всички материали се разпространяват под лиценз [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+# Developing Cross-Platform Apps 
+This repository contains the book **[Developing Cross-Platform Apps](https://dimitar-minchev.gitbook.io/developing-cross-platform-apps/)**. All materials are distributed under the [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
+
+<img src="download/en_cover.png" align="right" width="100" />
+
+| Format | ISBN |
+| :--- | :--- |
+| [PDF](download/en_book.pdf) | 978-619-7126-66-2 |
+| [MOBI](download/en_book.mobi) | 978-619-7126-67-9 |
+| [EPUB](download/en_book.epub) | 978-619-7126-68-6 |

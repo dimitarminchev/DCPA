@@ -6,9 +6,9 @@ All materials are distributed under the [CC-BY-NC-SA](https://creativecommons.or
 
 | Format | ISBN |
 | :--- | :--- |
-| [PDF](download/book.pdf) | 978-619-7126-66-2 |
-| [MOBI](download/book.mobi) | 978-619-7126-67-9 |
-| [EPUB](download/book.epub) | 978-619-7126-68-6 |
+| [PDF](https://github.com/dimitarminchev/DCPA/raw/main/download/en_book.pdf) | 978-619-7126-66-2 |
+| [MOBI](https://github.com/dimitarminchev/DCPA/raw/main/download/en_book.mobi) | 978-619-7126-67-9 |
+| [EPUB](https://github.com/dimitarminchev/DCPA/raw/main/download/en_book.epub) | 978-619-7126-68-6 |
 
 ## Author
 
@@ -21,6 +21,6 @@ He participates in the national program [Training for IT Skills and Career](http
 
 | Contact |
 | :--- |
-| Work: tel. +359 56 900 477 and e-mail: [mitko@bfu.bg](http://www.minchev.eu/about/mitko@bfu.bg) |
+| Work: tel. +359 56 900 477 and e-mail: [mitko@bfu.bg](mailto:mitko@bfu.bg) |
 | Personal: mobile +359 899 148 872 and e-mail: [dimitar.minchev@gmail.com](mailto:dimitar.minchev@gmail.com) |
 | Blog: [http://www.minchev.eu](http://www.minchev.eu "Dimitar Minchev") |

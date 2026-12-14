@@ -6,9 +6,9 @@
 
 | Формат | ISBN | 
 | :--- | :--- |
-| [PDF](download/book.pdf) | 978-619-7126-66-2 | 
-| [MOBI](download/book.mobi) | 978-619-7126-67-9 |
-| [EPUB](download/book.epub) | 978-619-7126-68-6 | 
+| [PDF](https://github.com/dimitarminchev/DCPA/raw/main/download/bg_book.pdf) | 978-619-7126-66-2 | 
+| [MOBI](https://github.com/dimitarminchev/DCPA/raw/main/download/bg_book.mobi) | 978-619-7126-67-9 |
+| [EPUB](https://github.com/dimitarminchev/DCPA/raw/main/download/bg_book.epub) | 978-619-7126-68-6 | 
 
 ## Автор
 
@@ -21,6 +21,6 @@
 
 | Контакт |
 | :--- |
-| Служебен: тел. +359 56 900 477 и e-mail: [mitko@bfu.bg](http://www.minchev.eu/about/mitko@bfu.bg) |
+| Служебен: тел. +359 56 900 477 и e-mail: [mitko@bfu.bg](mailto:mitko@bfu.bg) |
 | Личен:  моб. +359 899 148 872 и e-mail: [dimitar.minchev@gmail.com](mailto:dimitar.minchev@gmail.com) |
 | Блог: [http://www.minchev.eu](http://www.minchev.eu "Димитър Минчев") |

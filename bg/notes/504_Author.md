@@ -9,6 +9,6 @@
 
 | Контакт |
 | :--- |
-| Служебен: тел. +359 56 900 477 и e-mail: [mitko@bfu.bg](http://www.minchev.eu/about/mitko@bfu.bg) |
+| Служебен: тел. +359 56 900 477 и e-mail: [mitko@bfu.bg](mailto:mitko@bfu.bg) |
 | Личен:  моб. +359 899 148 872 и e-mail: [dimitar.minchev@gmail.com](mailto:dimitar.minchev@gmail.com) |
 | Блог: [http://www.minchev.eu](http://www.minchev.eu "Димитър Минчев") |

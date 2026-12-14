@@ -5,6 +5,6 @@
 
 | Формат | ISBN | Barcode |
 | :--- | :--- | :--- |
-| [PDF](/download/book.pdf) | 978-619-7126-66-2 | ![](/images/978-619-7126-66-2.gif) |
-| [MOBI](/download/book.mobi) | 978-619-7126-67-9 | ![](/images/978-619-7126-67-9.gif) |
-| [EPUB](/download/book.epub) | 978-619-7126-68-6 | ![](/images/978-619-7126-68-6.gif) |
+| [PDF](https://github.com/dimitarminchev/DCPA/raw/main/download/bg_book.pdf) | 978-619-7126-66-2 | ![](/images/978-619-7126-66-2.gif) |
+| [MOBI](https://github.com/dimitarminchev/DCPA/raw/main/download/bg_book.mobi) | 978-619-7126-67-9 | ![](/images/978-619-7126-67-9.gif) |
+| [EPUB](https://github.com/dimitarminchev/DCPA/raw/main/download/bg_book.epub) | 978-619-7126-68-6 | ![](/images/978-619-7126-68-6.gif) |
