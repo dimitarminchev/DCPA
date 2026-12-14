@@ -1,4 +1,4 @@
-# Формат 
+# Format 
 
  1. The tutorial is available for free reading as a GitBook-based [electronic version](https://dimitar-minchev.gitbook.io/developing-cross-platform-apps/).
 

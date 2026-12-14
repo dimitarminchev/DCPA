@@ -12,12 +12,7 @@ All materials are distributed under the [CC-BY-NC-SA](https://creativecommons.or
 
 ## Author
 
-**Dimitar Minchev** is a university lecturer at the Faculty of Informatics and Technical Sciences at Burgas Free University.
-He prepares students for the [Republican Student Programming Olympiad](http://www.bcpc.eu/) through the [Competitive Programming Club](https://dev.bfu.bg/).
-He organizes a competition for desktop and mobile application development: [HACKATHON @ BFU](https://dev.bfu.bg/hackathon/).
-He founded the [Programming Talents Academy](http://atp.bfu.bg/) and the [Robotics School](http://robots.bfu.bg/) for school students in Burgas.
-He initiated the student programming contest [CODE@BURGAS](https://spoj.bfu.bg/).
-He participates in the national program [Training for IT Skills and Career](https://github.com/dimitarminchev/ITCareer) of the Ministry of Education and Science.
+**Dimitar Minchev** is a university lecturer at the Center for Informatics and Technical Sciences at Burgas Free University. He participates in the national program [IT Skills and Career Training](https://github.com/dimitarminchev/ITCareer) of the Bulgarian Ministry of Education and Science. He initiated the student programming competition [CODE@BURGAS](https://codeburgas.com/).   He created the unique [Academy for Talents in Programming and School of Robotics](https://www.bfu.bg/bg/organizatsionna-struktura/akademiya-za-talanti-po-programirane) for students from Burgas. He prepares students for the [Republican Student Olympiad in Programming](http://www.bcpc.eu/) in the [Competitive Programming Club](https://www.bfu.bg/bg/studenti/studentski-zhivot/klub-po-sastezatelno-programirane). He organizes a competition for the development of desktop and mobile applications [HACKATHON @ BFU](https://dev.bfu.bg/hackathon/).
 
 | Contact |
 | :--- |
