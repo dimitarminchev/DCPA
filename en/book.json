@@ -1,0 +1,8 @@
+{
+    "title": "Developing Cross-Platform Apps",
+    "author": "Dimitar Minchev",
+    "gitbook": "3.2.3",
+    "plugins": [ 
+        "hints"
+    ]
+}

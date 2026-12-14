@@ -1,0 +1,19 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Developing Cross-Platform Apps
+  structure:
+    - type: space
+      key: bg
+      title: Български
+      path: bg
+      default: true
+      content:
+        directory: ./bg
+        language: bg
+    - type: space
+      key: en
+      title: English
+      path: en
+      content:
+        directory: ./en
+        language: en
